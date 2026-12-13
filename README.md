@@ -1,5 +1,5 @@
 # Bank Marketing: Term Deposit Prediction
-
+**Live demo:** https://amangautam6274-hue-bank-marketing-prediction-app-bhwbhk.streamlit.app
 Predicting which bank clients will open a term deposit (a fixed deposit) after a phone marketing call, so the bank can call fewer, better-chosen people.
 
 **Final result (held-out test set):** PR-AUC `0.496` | Recall `0.64` | Precision `0.44` | **₹7.74 lakh profit** versus a **₹6.15 lakh loss** from calling everyone.
